@@ -1,3 +1,5 @@
+> `ai_agent_sessions` and `ai_agent_session_messages` tables are [available in Fleet](https://fleetdm.com/tables/ai_agent_sessions).
+
 # AI Agent Sessions Osquery Extension
 
 An osquery extension that reports the AI coding agent session history stored on a host, as native osquery tables.

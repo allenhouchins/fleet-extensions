@@ -1,3 +1,5 @@
+> `local_network_permissions` table is [available in Fleet](https://fleetdm.com/tables/local_network_permissions).
+
 # Local Network Permissions Extension
 
 An osquery extension that exposes macOS Local Network Privacy permissions as a queryable table.

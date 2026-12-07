@@ -1,3 +1,5 @@
+> `windows_yellowkey` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # YellowKey osquery extension (CVE-2026-45585)
 
 A Windows-only osquery extension that returns one row of per-host verdict for the YellowKey BitLocker bypass ([CVE-2026-45585](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45585)). YellowKey abuses `autofstx.exe` inside the Windows Recovery Environment to drop an attacker into `cmd.exe` with the BitLocker volume unlocked; brief physical access is enough. Affects Windows 11, Server 2022, Server 2025. Microsoft shipped a mitigation on May 19 2026, no full patch yet.

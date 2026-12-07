@@ -1,3 +1,5 @@
+> `nuget_packages` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # NuGet Packages Osquery Extension (Go)
 
 A Go-based osquery extension that provides NuGet package search results as a native table. It runs `nuget search` and parses the output into a table with package name, version, and description.

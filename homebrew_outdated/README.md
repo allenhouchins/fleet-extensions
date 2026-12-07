@@ -1,3 +1,5 @@
+> `homebrew_outdated` table is [available in Fleet](https://fleetdm.com/tables/homebrew_outdated).
+
 # Homebrew Outdated Osquery Extension
 
 An osquery extension that provides information about outdated Homebrew packages on macOS systems.

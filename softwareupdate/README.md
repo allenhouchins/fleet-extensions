@@ -1,3 +1,5 @@
+> Pending Apple software updates are [available in Fleet](https://fleetdm.com/tables/software_update) in the `software_update` table.
+
 # Software Update Osquery Extension
 
 An osquery extension that lists available Apple software updates on macOS by running `softwareupdate --list --verbose` and exposing each item as a table row.

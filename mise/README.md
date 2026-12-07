@@ -1,3 +1,5 @@
+> `mise_installs` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # Mise Extension
 
 An osquery extension that exposes tools installed by the `mise` version manager as a native table.
