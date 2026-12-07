@@ -1,3 +1,5 @@
+> `apple_network_quality` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # Apple Network Quality Extension
 
 An osquery extension that exposes macOS network quality metrics from the built-in `networkQuality` command as a native table.

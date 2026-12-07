@@ -1,3 +1,5 @@
+> `santa_status`, `santa_allowed`, and `santa_denied` tables are [available in Fleet](https://fleetdm.com/tables/santa_status).
+
 # Santa Osquery Extension (Go)
 
 A Go-based osquery extension that provides access to Santa binary authorization rules and decision logs as native tables.

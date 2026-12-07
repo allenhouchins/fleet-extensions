@@ -1,3 +1,5 @@
+> `apple_accounts` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/55458).
+
 # apple_accounts Osquery Extension
 
 An osquery extension that reports the Apple Account (Apple ID / iCloud) each local user is signed in to on macOS, as a native osquery table.

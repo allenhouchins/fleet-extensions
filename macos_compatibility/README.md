@@ -1,3 +1,5 @@
+> `macos_compatibility` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # macOS Compatibility Table Osquery Extension (Go)
 
 A Go-based osquery extension that provides a table showing the compatibility of Mac hardware with the latest macOS versions.

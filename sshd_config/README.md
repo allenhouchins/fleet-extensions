@@ -1,3 +1,5 @@
+> `sshd_config` table is [available in Fleet](https://fleetdm.com/tables/sshd_config).
+
 # sshd_config Osquery Extension
 
 An osquery extension that reports the OpenSSH server's **effective** configuration — the output of `sshd -G` — as a native osquery table.

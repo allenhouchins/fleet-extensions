@@ -1,3 +1,5 @@
+> `ubuntu_pro_status` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # Ubuntu Pro Extension
 
 Provides Ubuntu Pro (formerly Ubuntu Advantage) status and configuration as a native osquery table.

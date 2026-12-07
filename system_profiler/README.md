@@ -1,3 +1,5 @@
+> `system_profiler` table is [available in Fleet](https://fleetdm.com/tables/system_profiler).
+
 # System Profiler Osquery Extension (Go)
 
 A Go-based osquery extension that provides macOS system profiler information as a native table. Query hardware and software details using SQL.

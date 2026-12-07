@@ -1,3 +1,5 @@
+> `mdatp_status` table in Fleet is [coming soon](https://github.com/fleetdm/fleet/issues/51382).
+
 # Microsoft Defender Health Osquery Extension
 
 A Go-based osquery extension that provides access to Microsoft Defender health using the `mdatp` binary.
