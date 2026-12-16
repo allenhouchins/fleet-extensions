@@ -1,5 +1,12 @@
 # Local Network Permissions Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`local_network_permissions`](https://fleetdm.com/tables/local_network_permissions) table on macOS, so you no longer need to deploy this extension. Use it in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The table is in fleetd 1.54.0 and later, which includes it from the [Mac Admins osquery extension](https://github.com/macadmins/osquery-extension). It has the same columns as this extension.
+>
+> Remove this extension from hosts that run fleetd 1.54.0 or later. It registers the same table name as fleetd, and osquery registers only one table per name, so queries can keep reaching this extension's table instead of Fleet's.
+
 An osquery extension that exposes macOS Local Network Privacy permissions as a queryable table.
 
 ## Overview

@@ -1,5 +1,12 @@
 # AI Agent Sessions Osquery Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`ai_agent_sessions`](https://fleetdm.com/tables/ai_agent_sessions) and [`ai_agent_session_messages`](https://fleetdm.com/tables/ai_agent_session_messages) tables on macOS, Linux, and Windows, so you no longer need to deploy this extension. Use them in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> Both tables are in fleetd 1.64.0 and later. They have every column this extension has. `ai_agent_sessions` adds `account_identifier`, and `ai_agent_session_messages` adds `tool_call_index`, `tool_use_id`, `action`, `target`, `decision`, and `cwd`.
+>
+> Remove this extension from hosts that run fleetd 1.64.0 or later. It registers the same table names as fleetd, and osquery registers only one table per name, so queries can keep reaching this extension's table instead of Fleet's.
+
 An osquery extension that reports the AI coding agent session history stored on a host, as native osquery tables.
 
 ## Overview

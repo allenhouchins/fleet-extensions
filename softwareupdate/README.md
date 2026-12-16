@@ -1,5 +1,10 @@
 # Software Update Osquery Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`software_update`](https://fleetdm.com/tables/software_update) table on macOS, so you no longer need to deploy this extension. Use it in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The per-update columns are in fleetd 1.63.0 and later. Moving to it changes the table name from `softwareupdate` to `software_update`. `size` becomes `size_kib`, an integer in KiB, and `recommended` becomes `1` or `0`. A `software_update_required` column is added: filter on `software_update_required = 1` to list only available updates.
+
 An osquery extension that lists available Apple software updates on macOS by running `softwareupdate --list --verbose` and exposing each item as a table row.
 
 ## Table Schema
