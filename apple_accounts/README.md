@@ -1,5 +1,12 @@
 # apple_accounts Osquery Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`apple_accounts`](https://fleetdm.com/tables/apple_accounts) table on macOS, so you no longer need to deploy this extension. Use it in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The table is in fleetd 1.65.0 and later. It has every column this extension has and adds `is_primary` and `is_managed`. Like this extension, it needs Full Disk Access, granted to fleetd.
+>
+> Remove this extension from hosts that run fleetd 1.65.0 or later. It registers the same table name as fleetd, and osquery registers only one table per name, so queries can keep reaching this extension's table instead of Fleet's.
+
 An osquery extension that reports the Apple Account (Apple ID / iCloud) each local user is signed in to on macOS, as a native osquery table.
 
 ## Overview

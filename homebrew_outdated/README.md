@@ -1,5 +1,12 @@
 # Homebrew Outdated Osquery Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`homebrew_outdated`](https://fleetdm.com/tables/homebrew_outdated) table on macOS, so you no longer need to deploy this extension. Use it in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The table is in fleetd 1.60.0 and later. This extension's `latest_version` column is `current_version` there, and it adds `type`, `install_path`, `app_name`, `auto_updates`, and `pinned_version`.
+>
+> Remove this extension from hosts that run fleetd 1.60.0 or later. It registers the same table name as fleetd, and osquery registers only one table per name, so queries can keep reaching this extension's table instead of Fleet's.
+
 An osquery extension that provides information about outdated Homebrew packages on macOS systems.
 
 ## Overview

@@ -1,5 +1,12 @@
 # sshd_config Osquery Extension
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`fleetd_sshd_config`](https://fleetdm.com/tables/fleetd_sshd_config) table on macOS and Linux, so you no longer need to deploy this extension. Use it in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The table is in fleetd 1.65.0 and later, with the same columns as this extension (`keyword`, `value`, and `connection_spec`). Only the table name changes, to `fleetd_sshd_config`.
+>
+> osquery 5.25.0 adds its own built-in `sshd_config` table, with different columns. On hosts running osquery 5.25.0 or later, osquery's table takes the `sshd_config` name, so this extension's table can't be used there.
+
 An osquery extension that reports the OpenSSH server's **effective** configuration — the output of `sshd -G` — as a native osquery table.
 
 ## Overview

@@ -1,5 +1,12 @@
 # Santa Osquery Extension (Go)
 
+> [!IMPORTANT]
+> **Archived: this extension is now built into Fleet.** Fleet's agent (fleetd) ships the [`santa_status`](https://fleetdm.com/tables/santa_status), [`santa_allowed`](https://fleetdm.com/tables/santa_allowed), and [`santa_denied`](https://fleetdm.com/tables/santa_denied) tables on macOS, so you no longer need to deploy this extension. Use them in Fleet instead. This extension is no longer maintained, and its binaries on the `latest` release won't be updated.
+>
+> The tables are in fleetd 1.49.1 and later. fleetd doesn't include this extension's `santa_rules` table. `santa_allowed` and `santa_denied` have the same columns as here. fleetd's `santa_status` adds `daemon_reachable` and `error` (fleetd 1.57.0 and later) and doesn't have `sync_full_sync_interval_seconds`, `sync_push_notifications_full_sync_interval_seconds`, or `sync_push_server`.
+>
+> Remove this extension from hosts that run fleetd 1.49.1 or later. It registers `santa_status`, `santa_allowed`, and `santa_denied` under the same names as fleetd, and osquery registers only one table per name, so queries can keep reaching this extension's tables instead of Fleet's.
+
 A Go-based osquery extension that provides access to Santa binary authorization rules and decision logs as native tables.
 
 ## Table Schemas
